@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "shieldbreaker",
+  "version": "${version}",
+  "name": "Shield Breaker",
+  "description": "Auto-swaps to axe and performs a crit hit when targeting a shield-blocking player.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.shieldbreaker.ShieldBreakerMod"
+    ]
+  },
+  "mixins": [
+    "shieldbreaker.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1"
+  }
+}
